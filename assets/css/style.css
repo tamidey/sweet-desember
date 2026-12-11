@@ -1,0 +1,138 @@
+
+:root {
+    --cream: #FFF9F0;
+    --cranberry: #A8324A;
+    --cranberry-dark: #84263A;
+    --sage: #879B78;
+    --sage-light: #E8EEE3;
+    --brown: #55433D;
+    --white: #FFFFFF;
+}
+
+.stApp {
+    background-color: var(--cream);
+    color: var(--brown);
+}
+
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    color: var(--cranberry) !important;
+    font-weight: 700 !important;
+}
+
+p, label {
+    color: var(--brown);
+}
+
+/* Warna tulisan khusus tombol Pilih Produk */
+.st-key-produk_P001 button p,
+.st-key-produk_P002 button p,
+.st-key-produk_P003 button p,
+.st-key-produk_P004 button p,
+.st-key-produk_P005 button p {
+    color: #FFFFFF !important;
+}
+/* Tulisan tombol Tambahkan ke Keranjang */
+.st-key-tambah button p {
+    color: #FFFFFF !important;
+}
+
+/* Tulisan tombol Kosongkan Keranjang */
+.st-key-kosongkan button p {
+    color: #FFFFFF !important;
+}
+
+/* Tulisan tombol Buat Pesanan */
+.st-key-buat_pesanan button p {
+    color: var(--brown) !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #F2E9DD;
+    border-right: 1px solid #E5D8CA;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2 {
+    color: var(--cranberry) !important;
+}
+
+/* Navigasi */
+[data-testid="stSidebarNav"] {
+    padding-top: 1rem;
+}
+
+/* Tombol utama */
+.stButton > button {
+    background-color: var(--cranberry);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    transition: 0.2s;
+}
+
+.stButton > button:hover {
+    background-color: var(--cranberry-dark);
+    color: white;
+    border: none;
+}
+
+/* Tulisan tombol di halaman Keranjang */
+.stButton > button {
+    color: white;
+}
+
+/* Kartu */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: white;
+    border-radius: 14px;
+    border-color: #E9DED2;
+}
+
+/* Metric */
+[data-testid="stMetric"] {
+    background-color: white;
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid #E9DED2;
+}
+
+/* Form */
+[data-testid="stForm"] {
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #E9DED2;
+}
+
+/* Input */
+.stTextInput input,
+.stNumberInput input {
+    border-radius: 9px;
+}
+
+/* Pembatas */
+hr {
+    border-color: #E5D8CA;
+}
+
+/* Tabel */
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    border: 1px solid #E9DED2;
+}
+
+/* Pesan */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+
